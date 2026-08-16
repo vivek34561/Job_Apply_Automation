@@ -1,0 +1,17 @@
+{
+  "satyam@gmail.com": {
+    "name": "SATYAM",
+    "email": "satyam@gmail.com",
+    "password": "vivek2175"
+  },
+  "testuser@example.com": {
+    "name": "Test User",
+    "email": "testuser@example.com",
+    "password": "mysecretpassword"
+  },
+  "temp@gmail.com": {
+    "name": "temp",
+    "email": "temp@gmail.com",
+    "password": "temp1234"
+  }
+}

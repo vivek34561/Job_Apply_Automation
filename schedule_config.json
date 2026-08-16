@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "time": "21:53",
+  "persona": "AI Engineer",
+  "location": "Bengaluru, India",
+  "datePosted": "r86400",
+  "experienceLevel": "2",
+  "distance": "25",
+  "easyApply": "true",
+  "dailyCap": 45,
+  "batchSize": 15,
+  "lastRunDate": "2026-08-16"
+}
